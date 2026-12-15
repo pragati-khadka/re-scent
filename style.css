@@ -1,0 +1,235 @@
+
+/* RE:SCENT - Website Styling */
+
+:root {
+    --cream: #f8f3eb;
+    --brown: #38271f;
+    --gold: #b08d57;
+    --white: #ffffff;
+    --soft-brown: #806b5b;
+}
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--brown);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e4cfad;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Sections */
+section {
+    background-color: var(--white);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: var(--brown);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 10px;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #c8b9a5;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Record Container */
+#records-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--brown);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    input,
+    select {
+        width: 100%;
+    }
+}
+/* Educational solution sections */
+.solution-card {
+    background-color: var(--card-bg, #fffaf3);
+    border: 1px solid #e5d5c2;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.solution-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.solution-card h3 {
+    color: #79583e;
+    margin-bottom: 10px;
+}
+
+.solution-card p {
+    line-height: 1.7;
+}
+/* Sustainable Packaging Images */
+.solution-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: block;
+    background-color: #fffaf3;
+}
+/* Sustainable Packaging Images */
+
+.solution-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #fffaf3;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.image-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.image-row img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #fffaf3;
+    display: block;
+}
+/* Sustainable packaging images */
+.solution-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: #fffaf3;
+}
+
+.image-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.image-row img {
+    width: calc(50% - 5px);
+}

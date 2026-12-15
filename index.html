@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RE:SCENT | Know Your Fragrance</title>
+
+    <meta name="description" content="RE:SCENT promotes perfume authenticity awareness and responsible consumption in Kathmandu.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>RE:SCENT</h1>
+        <p>Know Your Fragrance. Choose Responsibly.</p>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#authenticity">Authenticity</a>
+            <a href="#sustainability">Sustainability</a>
+            <a href="#summary">Overview</a>
+            <a href="#discover">Discover</a>
+            <a href="#survey">Survey</a>
+        </nav>
+    </header>
+
+    <!-- Main Website Content -->
+    <main>
+
+        <!-- Introduction Section -->
+        <section id="home">
+            <h2>Discover the Truth Behind Your Fragrance</h2>
+
+            <p>
+                RE:SCENT is a local awareness project focused on
+                perfume authenticity and responsible consumption
+                in Kathmandu, Nepal.
+            </p>
+
+            <p>
+                Learn how to make informed perfume purchasing
+                decisions and explore responsible ways to reuse
+                or dispose of empty perfume bottles.
+            </p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Our Project</h2>
+
+            <p>
+                This project supports Sustainable Development
+                Goal 12: Responsible Consumption and Production.
+                It aims to understand local perfume purchasing
+                habits, awareness of counterfeit products and
+                empty perfume bottle practices.
+            </p>
+        </section>
+
+        <!-- Authenticity Awareness -->
+        <section id="authenticity">
+            <h2>Know Your Fragrance</h2>
+
+            <p>
+                Learn how to make informed decisions and reduce the risk
+                of purchasing counterfeit perfumes.
+            </p>
+
+            <div class="solution-card">
+                <h3>1. Buy from Trusted Sellers</h3>
+                <p>
+                    Choose official brand stores or authorized retailers.
+                    Be cautious when buying from unknown sellers.
+                </p>
+            </div>
+
+            <div class="solution-card">
+                <h3>2. Check the Packaging</h3>
+                <p>
+                    Look for clear printing, quality packaging,
+                    correct spelling and properly sealed products.
+                </p>
+            </div>
+
+            <div class="solution-card">
+                <h3>3. Check the Batch Code</h3>
+                <p>
+                    Look for a batch code on the perfume bottle and
+                    packaging. Check it using reliable brand information.
+                </p>
+            </div>
+
+            <div class="solution-card">
+                <h3>4. Be Careful with Unusually Low Prices</h3>
+                <p>
+                    Extremely low prices can be a warning sign.
+                    Compare prices with trusted retailers.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sustainable Packaging -->
+        <section id="sustainability">
+            <h2>Give Your Bottle a Second Life</h2>
+
+            <p>
+                Empty perfume bottles do not always need to become waste.
+                Explore simple ways to reuse and dispose of them responsibly.
+            </p>
+
+            <!-- Card 1 -->
+            <div class="solution-card">
+                <img src="images/flower-vase.jpg"
+                     alt="Empty perfume bottle reused as a flower vase">
+
+                <h3>1. Use as a Decorative Vase</h3>
+                <p>
+                    Clean suitable glass bottles and use them
+                    as small decorative flower vases.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="solution-card">
+                <div class="image-row">
+                    <img src="images/decor.jpg"
+                         alt="Empty perfume bottle used as home decoration">
+
+                    <img src="images/candle-vase.jpg"
+                         alt="Perfume bottle reused as a candle vase">
+                </div>
+
+                <h3>2. Create Home Decorations</h3>
+                <p>
+                    Reuse empty bottles as decorative pieces
+                    for shelves, desks or dressing tables.
+                </p>
+            </div>
+
+           <!-- Card 3 -->
+<div class="solution-card">
+    <img src="images/recycle.png"
+         alt="Glass perfume bottles ready for recycling">
+
+    <h3>3. Recycle Responsibly</h3>
+    <p>
+        Check local recycling facilities to see whether
+        they accept perfume glass bottles and their components.
+    </p>
+</div>
+<!-- Card 4 -->
+<div class="solution-card">
+    <img src="images/diy.jpg"
+         alt="Refillable perfume bottle">
+
+    <h3>4. Choose Refillable Perfumes</h3>
+    <p>
+        Consider brands that offer refill options
+        to reduce unnecessary packaging waste.
+    </p>
+</div>
+
+        </section>
+
+        <!-- Survey Summary -->
+        <section id="summary">
+            <h2>Survey Overview</h2>
+
+            <div id="summary-container">
+                <p>Loading survey statistics...</p>
+            </div>
+        </section>
+
+        <!-- Discover Records -->
+        <section id="discover">
+            <h2>Explore Survey Findings</h2>
+
+            <div class="controls">
+
+                <label for="searchInput">Search records:</label>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search..."
+                >
+
+                <label for="categoryFilter">Filter by awareness:</label>
+                <select id="categoryFilter">
+                    <option value="all">All categories</option>
+                    <option value="Yes, confidently">Confident</option>
+                    <option value="Somewhat">Somewhat aware</option>
+                    <option value="No">Not aware</option>
+                </select>
+
+                <label for="sortOrder">Sort by perfumes purchased:</label>
+                <select id="sortOrder">
+                    <option value="default">Default order</option>
+                    <option value="ascending">Lowest to highest</option>
+                    <option value="descending">Highest to lowest</option>
+                </select>
+
+            </div>
+
+            <div id="records-container">
+                <p>Loading survey records...</p>
+            </div>
+        </section>
+
+        <!-- Survey Participation Section -->
+        <section id="survey">
+            <h2>Make Informed Choices</h2>
+
+            <p>
+                Understanding perfume authenticity and responsible
+                consumption can help us make better purchasing decisions.
+            </p>
+
+            <h2>Submit a Report or Update</h2>
+
+            <p>
+                Share information about perfume authenticity
+                and responsible packaging.
+            </p>
+
+            <form id="recordForm">
+
+                <h3>Section A – Purchasing Habits</h3>
+
+                <label for="ageGroup">
+                    1. What is your age group?
+                </label>
+
+                <select id="ageGroup" required>
+                    <option value="">Choose an option</option>
+                    <option>Under 18</option>
+                    <option>18-24</option>
+                    <option>25-34</option>
+                    <option>35-44</option>
+                    <option>45-above</option>
+                </select>
+
+                <label for="perfumesPurchased">
+                    2. How many perfumes have you purchased?
+                </label>
+
+                <input
+                    type="number"
+                    id="perfumesPurchased"
+                    min="0"
+                    required
+                >
+
+                <label for="purchaseLocation">
+                    3. Where do you usually buy perfumes?
+                </label>
+
+                <select id="purchaseLocation" required>
+                    <option value="">Choose an option</option>
+                    <option>Official perfume store</option>
+                    <option>Online shopping platforms</option>
+                    <option>Social media sellers</option>
+                    <option>Local shops</option>
+                    <option>Others</option>
+                </select>
+
+                <h3>Section B – Authenticity Awareness</h3>
+
+                <label for="authenticityImportance">
+                    4. How important is perfume authenticity to you?
+                </label>
+
+                <select id="authenticityImportance" required>
+                    <option value="">Choose an option</option>
+                    <option>Very important</option>
+                    <option>Important</option>
+                    <option>Somewhat important</option>
+                    <option>Not important</option>
+                </select>
+
+                <label for="authenticityAwareness">
+                    5. How confident are you in identifying authentic perfumes?
+                </label>
+
+                <select id="authenticityAwareness" required>
+                    <option value="">Choose an option</option>
+                    <option>Yes, confidently</option>
+                    <option>Somewhat familiar</option>
+                    <option>No</option>
+                </select>
+
+                <label>
+                    6. What do you check before purchasing a perfume?
+                    (Select all that apply)
+                </label>
+
+                <label>
+                    <input type="checkbox" name="purchaseChecks" value="Seller reputation">
+                    Seller reputation
+                </label>
+
+                <label>
+                    <input type="checkbox" name="purchaseChecks" value="Packaging">
+                    Packaging
+                </label>
+
+                <label>
+                    <input type="checkbox" name="purchaseChecks" value="Batch code">
+                    Batch code
+                </label>
+
+                <label>
+                    <input type="checkbox" name="purchaseChecks" value="Price">
+                    Price
+                </label>
+
+                <label>
+                    <input type="checkbox" name="purchaseChecks" value="Reviews and receipts">
+                    Reviews and receipts
+                </label>
+
+                <label>
+                    <input type="checkbox" name="purchaseChecks" value="I do not check">
+                    I do not check
+                </label>
+
+                <label for="counterfeitConcern">
+                    7. Are you concerned that you may have purchased counterfeit perfume?
+                </label>
+
+                <select id="counterfeitConcern" required>
+                    <option value="">Choose an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Maybe</option>
+                </select>
+
+                <label for="counterfeitRiskAwareness">
+                    8. How familiar are you with the risks of counterfeit perfumes?
+                </label>
+
+                <select id="counterfeitRiskAwareness" required>
+                    <option value="">Choose an option</option>
+                    <option>Very familiar</option>
+                    <option>Somewhat familiar</option>
+                    <option>Not familiar</option>
+                </select>
+
+                <h3>Section C – Sustainability and Packaging</h3>
+
+                <label for="emptyBottleAction">
+                    9. What do you usually do with empty perfume bottles?
+                </label>
+
+                <select id="emptyBottleAction" required>
+                    <option value="">Choose an option</option>
+                    <option>Throw them away</option>
+                    <option>Keep them</option>
+                    <option>Reuse them</option>
+                    <option>Recycle them</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="hasReusedBottle">
+                    10. Have you ever reused an empty perfume bottle?
+                </label>
+
+                <select id="hasReusedBottle" required>
+                    <option value="">Choose an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Never thought about it</option>
+                </select>
+
+                <label for="interestedInReuseDisposal">
+                    11. Would you be interested in learning ways to reuse
+                    or responsibly dispose of empty perfume bottles?
+                </label>
+
+                <select id="interestedInReuseDisposal" required>
+                    <option value="">Choose an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Maybe</option>
+                </select>
+
+                <h3>Section D – Overall Awareness</h3>
+
+                <label for="interestedInAuthenticityInfo">
+                    12. Would you like to learn more about identifying
+                    authentic perfumes and making responsible purchasing decisions?
+                </label>
+
+                <select id="interestedInAuthenticityInfo" required>
+                    <option value="">Choose an option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                    <option>Maybe</option>
+                </select>
+
+                <button type="submit">Submit Record</button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer>
+        <p>&copy; 2026 RE:SCENT | Student Web Technology Project</p>
+        <p>Kathmandu, Nepal</p>
+    </footer>
+
+</body>
+</html>
+

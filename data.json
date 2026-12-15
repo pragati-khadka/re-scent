@@ -1,0 +1,306 @@
+[
+  {
+    "id": "R001",
+    "submittedAt": "12/12/2026 15:06:01",
+    "ageGroup": "25-34",
+    "perfumesPurchased": 5,
+    "perfumesPurchasedResponse": "5",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Seller reputation"
+    ],
+    "counterfeitConcern": "No",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Throw them away",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R002",
+    "submittedAt": "12/12/2026 15:08:34",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 1,
+    "perfumesPurchasedResponse": "1",
+    "purchaseLocation": "Online shopping platforms",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Reviews and receipts"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R003",
+    "submittedAt": "12/12/2026 15:14:33",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 1,
+    "perfumesPurchasedResponse": "1",
+    "purchaseLocation": "local shops",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Brand and packaging"
+    ],
+    "counterfeitConcern": "Maybe",
+    "counterfeitRiskAwareness": "Not familiar",
+    "emptyBottleAction": "Recycle them",
+    "hasReusedBottle": "Never thought about it",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R004",
+    "submittedAt": "12/12/2026 15:17:32",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 3,
+    "perfumesPurchasedResponse": "3",
+    "purchaseLocation": "local shops",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "No",
+    "purchaseChecks": [
+      "Reviews and receipts"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Throw them away",
+    "hasReusedBottle": "Yes",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R005",
+    "submittedAt": "12/12/2026 15:19:04",
+    "ageGroup": "35-44",
+    "perfumesPurchased": 3,
+    "perfumesPurchasedResponse": "3",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Batch code"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Very familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "Never thought about it",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R006",
+    "submittedAt": "12/12/2026 15:33:13",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 3,
+    "perfumesPurchasedResponse": "3",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Batch code"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Not familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "Yes",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R007",
+    "submittedAt": "12/12/2026 15:46:37",
+    "ageGroup": "25-34",
+    "perfumesPurchased": 3,
+    "perfumesPurchasedResponse": "3",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "somewhat",
+    "purchaseChecks": [
+      "Seller reputation"
+    ],
+    "counterfeitConcern": "No",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R008",
+    "submittedAt": "12/12/2026 16:35:33",
+    "ageGroup": "18-24",
+    "perfumesPurchased": null,
+    "perfumesPurchasedResponse": "9-more",
+    "purchaseLocation": "local shops",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Brand and packaging"
+    ],
+    "counterfeitConcern": "Maybe",
+    "counterfeitRiskAwareness": "Very familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R009",
+    "submittedAt": "12/12/2026 17:10:54",
+    "ageGroup": "18-24",
+    "perfumesPurchased": null,
+    "perfumesPurchasedResponse": "9-more",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Reviews and receipts"
+    ],
+    "counterfeitConcern": "Maybe",
+    "counterfeitRiskAwareness": "Not familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "Yes",
+    "interestedInReuseDisposal": "No",
+    "interestedInAuthenticityInfo": "No"
+  },
+  {
+    "id": "R010",
+    "submittedAt": "12/12/2026 17:16:33",
+    "ageGroup": "25-34",
+    "perfumesPurchased": 4,
+    "perfumesPurchasedResponse": "4",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "somewhat",
+    "purchaseChecks": [
+      "Seller reputation"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R011",
+    "submittedAt": "12/12/2026 17:33:53",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 3,
+    "perfumesPurchasedResponse": "3",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Brand and packaging"
+    ],
+    "counterfeitConcern": "Maybe",
+    "counterfeitRiskAwareness": "Very familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "Yes",
+    "interestedInReuseDisposal": "Maybe",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R012",
+    "submittedAt": "12/12/2026 17:50:44",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 2,
+    "perfumesPurchasedResponse": "2",
+    "purchaseLocation": "local shops",
+    "authenticityImportance": "Important",
+    "authenticityAwareness": "No",
+    "purchaseChecks": [
+      "Reviews and receipts"
+    ],
+    "counterfeitConcern": "Maybe",
+    "counterfeitRiskAwareness": "Not familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R013",
+    "submittedAt": "12/12/2026 18:04:38",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 4,
+    "perfumesPurchasedResponse": "4",
+    "purchaseLocation": "others",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "somewhat",
+    "purchaseChecks": [
+      "Brand and packaging"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Very familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Maybe",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R014",
+    "submittedAt": "12/12/2026 18:24:56",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 4,
+    "perfumesPurchasedResponse": "4",
+    "purchaseLocation": "others",
+    "authenticityImportance": "Important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Reviews and receipts"
+    ],
+    "counterfeitConcern": "No",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "No",
+    "interestedInReuseDisposal": "Maybe",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R015",
+    "submittedAt": "12/12/2026 19:27:24",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 2,
+    "perfumesPurchasedResponse": "2",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Very important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Brand and packaging"
+    ],
+    "counterfeitConcern": "Yes",
+    "counterfeitRiskAwareness": "Somewhat familiar",
+    "emptyBottleAction": "Keep them",
+    "hasReusedBottle": "Never thought about it",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  },
+  {
+    "id": "R016",
+    "submittedAt": "12/12/2026 19:57:52",
+    "ageGroup": "18-24",
+    "perfumesPurchased": 2,
+    "perfumesPurchasedResponse": "2",
+    "purchaseLocation": "official perfume store",
+    "authenticityImportance": "Important",
+    "authenticityAwareness": "Yes, confidently",
+    "purchaseChecks": [
+      "Brand and packaging"
+    ],
+    "counterfeitConcern": "No",
+    "counterfeitRiskAwareness": "Very familiar",
+    "emptyBottleAction": "other",
+    "hasReusedBottle": "Yes",
+    "interestedInReuseDisposal": "Yes",
+    "interestedInAuthenticityInfo": "Yes"
+  }
+]
