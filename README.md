@@ -76,6 +76,6 @@ RE:SCENT supports responsible consumption by encouraging consumers to make infor
 
 ## Project Author
 
-Student Name: [Your Name]  
-Course: BIT 6093 – Database Management System / Third Semester
+Student Name: Pragati Khadka 
+Course: BIT 6093 – Web Technology  / Third Semester
 
