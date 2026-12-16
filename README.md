@@ -77,5 +77,5 @@ RE:SCENT supports responsible consumption by encouraging consumers to make infor
 ## Project Author
 
 Student Name: Pragati Khadka 
-Course: BIT 6093 – Web Technology  / Third Semester
+Course: BIT 6124 – Web Technology  / Third Semester
 
