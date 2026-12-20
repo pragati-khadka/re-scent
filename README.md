@@ -1,4 +1,5 @@
 
+
 # RE:SCENT – Know Your Fragrance. Choose Responsibly.
 
 ## Project Overview
@@ -7,7 +8,17 @@ RE:SCENT is a web-based awareness project developed under **Sustainable Developm
 
 The website focuses on increasing consumer awareness of authentic and counterfeit perfumes while encouraging responsible purchasing, empty perfume bottle reuse, and proper disposal practices.
 
-The project is based on an anonymous survey of 16 respondents from Kathmandu, Nepal.
+The project focuses on the awareness problem in Ward No. 8, Kathmandu, Nepal. It uses an anonymous survey of 16 respondents from Kathmandu to understand perfume purchasing habits, authenticity awareness, and empty bottle disposal practices.
+
+## Live Website
+
+Visit the RE:SCENT website:
+
+https://pragati-khadka.github.io/re-scent/
+
+## GitHub Repository
+
+https://github.com/pragati-khadka/re-scent
 
 ## Project Objectives
 
@@ -16,17 +27,19 @@ The project is based on an anonymous survey of 16 respondents from Kathmandu, Ne
 - Encourage responsible perfume purchasing decisions.
 - Promote reuse and responsible disposal of empty perfume bottles.
 - Present anonymous survey findings through an interactive website.
+- Support SDG 12 by promoting responsible consumption and production.
 
 ## Main Features
 
 - Display of anonymous survey records.
-- Live search to find specific records.
+- Live, case-insensitive search.
 - Category filtering.
-- Sorting by the number of perfumes purchased.
-- Summary statistics calculated from survey data.
-- Favourite records saved using localStorage.
+- Summary statistics based on survey data.
 - Form for submitting additional records.
+- Locally saved additional records using localStorage.
+- Dark Mode and Light Mode toggle with saved theme preference.
 - Responsive layout for desktop, tablet, and mobile screens.
+- Authenticity awareness and sustainability information.
 
 ## Technologies Used
 
@@ -35,36 +48,43 @@ The project is based on an anonymous survey of 16 respondents from Kathmandu, Ne
 - JavaScript (ES6+)
 - JSON
 - Browser localStorage
+- Fetch API
 - Visual Studio Code
 - Google Forms for survey collection
+- GitHub Pages for website hosting
 
 ## Project Structure
 
 ```text
-sdg-local-impact/
+re-scent/
 │
 ├── images/
+├── network-screenshots/
 ├── index.html
 ├── style.css
 ├── script.js
 ├── data.json
 ├── sources.md
+├── NETWORK.md
+├── AI_LOG.md
+├── survey_responses.xlsx
 └── README.md
 ```
 
 ## How to Run the Website
 
-1. Download or clone the project folder.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html`.
-4. Run the project using the Live Server extension.
-5. The website will open in your browser.
+1. Clone or download the project repository.
+2. Open the project folder in Visual Studio Code.
+3. Run the website using the Live Server extension.
+4. The website will open in your browser.
+
+The website fetches survey records from `data.json` using JavaScript.
 
 ## Data Source
 
 The project uses 16 anonymous survey responses collected through Google Forms.
 
-The original survey records are stored in `data.json`. Further information about data collection and individual record sources is provided in `sources.md`.
+The original survey records are stored in `data.json`. Further information about data collection and sources is provided in `sources.md`.
 
 Additional records submitted through the website form are stored locally in the browser using localStorage.
 
@@ -72,10 +92,11 @@ Additional records submitted through the website form are stored locally in the 
 
 **SDG 12 – Responsible Consumption and Production**
 
-RE:SCENT supports responsible consumption by encouraging consumers to make informed purchasing decisions, recognize counterfeit products, and consider more sustainable packaging practices.
+RE:SCENT supports responsible consumption by encouraging consumers to make informed purchasing decisions, recognize counterfeit products, and consider sustainable practices for reusing and disposing of empty perfume bottles.
 
 ## Project Author
 
-Student Name: Pragati Khadka 
-Course: BIT 6124 – Web Technology  / Third Semester
-
+Student Name: Pragati Khadka  
+Course: Web Technology (BIT60124)  
+Department: Information Technology  
+College: Phoenix College of Management
