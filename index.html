@@ -325,13 +325,29 @@
                     type="text"
                     id="search-input"
                     placeholder="Search responses..."
+                    aria-label="Search survey responses"
                 >
 
-                <select id="awareness-filter">
+                <select
+                    id="awareness-filter"
+                    aria-label="Filter by awareness level">
+
                     <option value="all">All Awareness Levels</option>
                     <option value="Yes, confidently">Yes, confidently</option>
                     <option value="Somewhat">Somewhat</option>
                     <option value="No">No</option>
+
+                </select>
+
+                <!-- Numeric Sorting -->
+                <select
+                    id="sort-order"
+                    aria-label="Sort by perfumes purchased">
+
+                    <option value="default">Default Order</option>
+                    <option value="ascending">Perfumes Purchased: Low to High</option>
+                    <option value="descending">Perfumes Purchased: High to Low</option>
+
                 </select>
 
             </div>
@@ -456,6 +472,8 @@
     </footer>
 
 </body>
+
 </html>
+
 
 

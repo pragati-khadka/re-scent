@@ -27,7 +27,6 @@ function countAnswers(records, field, answer) {
 
 function getPercentage(value, total) {
     if (total === 0) return 0;
-
     return Math.round((value / total) * 100);
 }
 
@@ -37,7 +36,6 @@ function getPercentage(value, total) {
 // ========================================
 
 function getSavedRecords() {
-
     try {
         const savedRecords =
             JSON.parse(localStorage.getItem("addedRecords")) || [];
@@ -46,7 +44,6 @@ function getSavedRecords() {
 
     } catch (error) {
         console.error("Could not read saved responses:", error);
-
         return [];
     }
 }
@@ -57,9 +54,7 @@ function getSavedRecords() {
 // ========================================
 
 async function loadRecords() {
-
     try {
-
         const response = await fetch("./data.json");
 
         if (!response.ok) {
@@ -72,22 +67,17 @@ async function loadRecords() {
             throw new Error("data.json must contain an array");
         }
 
-        // Original questionnaire responses only
         allRecords = dataRecords;
 
-        // Dashboard uses original survey records only
-        displaySummary(allRecords);
         displayCharts(allRecords);
         displayFindings(allRecords);
 
-        // Discover section shows original and website submissions
         displayRecords([
             ...allRecords,
             ...getSavedRecords()
         ]);
 
     } catch (error) {
-
         console.error("Error loading survey data:", error);
 
         if (summaryContainer) {
@@ -99,9 +89,7 @@ async function loadRecords() {
             findingsContainer.textContent =
                 "Survey findings could not be loaded.";
         }
-
     }
-
 }
 
 
@@ -110,7 +98,6 @@ async function loadRecords() {
 // ========================================
 
 function displaySummary(records) {
-
     if (!summaryContainer) return;
 
     const total = records.length;
@@ -136,59 +123,39 @@ function displaySummary(records) {
     summaryContainer.innerHTML = `
 
         <div class="summary-card">
-
             <h3>Total Respondents</h3>
-
             <p>${total}</p>
-
-            <span>Survey responses collected</span>
-
+            <span>Survey responses currently displayed</span>
         </div>
 
-
         <div class="summary-card">
-
             <h3>Importance of Perfume Authenticity</h3>
-
             <p>${veryImportant} of ${total}</p>
-
             <span>
                 ${getPercentage(veryImportant, total)}%
                 consider it very important
             </span>
-
         </div>
 
-
         <div class="summary-card">
-
             <h3>Confident in Identifying Genuine Perfumes</h3>
-
             <p>${confident} of ${total}</p>
-
             <span>
                 ${getPercentage(confident, total)}%
                 identify genuine perfumes confidently
             </span>
-
         </div>
 
-
         <div class="summary-card">
-
             <h3>Interested in Learning</h3>
-
             <p>${interested} of ${total}</p>
-
             <span>
                 ${getPercentage(interested, total)}%
                 want authenticity information
             </span>
-
         </div>
 
     `;
-
 }
 
 
@@ -197,11 +164,9 @@ function displaySummary(records) {
 // ========================================
 
 function createChart(records, field, title) {
-
     const counts = {};
 
     records.forEach(record => {
-
         const answer = record[field];
 
         if (
@@ -209,11 +174,8 @@ function createChart(records, field, title) {
             answer !== null &&
             answer !== ""
         ) {
-
             counts[answer] = (counts[answer] || 0) + 1;
-
         }
-
     });
 
     const entries = Object.entries(counts);
@@ -224,70 +186,47 @@ function createChart(records, field, title) {
     );
 
     if (entries.length === 0) {
-
         return `
-
             <div class="chart-card">
-
                 <h3>${title}</h3>
-
                 <p>No data available.</p>
-
             </div>
-
         `;
-
     }
 
     const bars = entries.map(([answer, count]) => {
-
         const percentage = getPercentage(
             count,
             totalAnswered
         );
 
         return `
-
             <div class="bar-row">
 
                 <div class="bar-label">
-
                     <span>${answer}</span>
-
                     <strong>${count}</strong>
-
                 </div>
 
                 <div class="bar-track">
-
                     <div
                         class="bar-fill"
                         style="width: ${percentage}%"
                     ></div>
-
                 </div>
 
                 <small>${percentage}%</small>
 
             </div>
-
         `;
-
     }).join("");
 
-
     return `
-
         <div class="chart-card">
-
             <h3>${title}</h3>
-
             ${bars}
-
         </div>
-
     `;
-
 }
 
 
@@ -296,11 +235,9 @@ function createChart(records, field, title) {
 // ========================================
 
 function displayCharts(records) {
-
     if (!findingsContainer) return;
 
     findingsContainer.innerHTML = `
-
         <div class="charts-grid">
 
             ${createChart(
@@ -334,9 +271,7 @@ function displayCharts(records) {
             )}
 
         </div>
-
     `;
-
 }
 
 
@@ -345,7 +280,6 @@ function displayCharts(records) {
 // ========================================
 
 function displayFindings(records) {
-
     if (!findingsContainer) return;
 
     const total = records.length;
@@ -382,92 +316,57 @@ function displayFindings(records) {
         "Keep them"
     );
 
-
     const findings = [
-
         {
             title: "Importance of Authenticity",
-
             value: veryImportant,
-
             description:
                 `${veryImportant} out of ${total} respondents consider perfume authenticity very important.`
         },
-
         {
             title: "Awareness of Genuine Perfumes",
-
             value: confident,
-
             description:
                 `${confident} out of ${total} respondents say they can confidently identify authentic perfumes.`
         },
-
         {
             title: "Interest in Learning",
-
             value: interested,
-
             description:
                 `${interested} out of ${total} respondents want to learn more about perfume authenticity.`
         },
-
         {
             title: "Responsible Bottle Practices",
-
             value: reuseInterested,
-
             description:
                 `${reuseInterested} out of ${total} respondents are interested in learning about reuse and proper disposal.`
         },
-
         {
             title: "Empty Bottle Habits",
-
             value: keepBottles,
-
             description:
                 `${keepBottles} out of ${total} respondents say they keep their empty perfume bottles.`
         }
-
     ];
 
-
     const findingsHTML = findings.map(item => `
-
         <div class="finding-card">
-
             <h3>${item.title}</h3>
-
-            <p class="finding-number">
-                ${item.value} / ${total}
-            </p>
-
+            <p class="finding-number">${item.value} / ${total}</p>
             <p>${item.description}</p>
-
         </div>
-
     `).join("");
-
-
-    // Add key findings below the existing charts
 
     const findingsSection = document.createElement("div");
 
     findingsSection.innerHTML = `
-
         <h2 class="findings-heading">Key Survey Findings</h2>
-
         <div class="findings-grid">
-
             ${findingsHTML}
-
         </div>
-
     `;
 
     findingsContainer.appendChild(findingsSection);
-
 }
 
 
@@ -476,7 +375,6 @@ function displayFindings(records) {
 // ========================================
 
 function displayRecords(records) {
-
     const recordsContainer =
         document.getElementById("records-container");
 
@@ -488,15 +386,22 @@ function displayRecords(records) {
     const awarenessFilter =
         document.getElementById("awareness-filter");
 
-    const searchText = searchInput.value.toLowerCase();
+    const sortOrder =
+        document.getElementById("sort-order");
 
-    const selectedAwareness = awarenessFilter.value;
+    const searchText =
+        searchInput.value.toLowerCase().trim();
+
+    const selectedAwareness =
+        awarenessFilter.value;
+
+    const selectedSort =
+        sortOrder.value;
 
 
     // Search and filter records
 
     const filteredRecords = records.filter(record => {
-
         const searchableText =
             JSON.stringify(record).toLowerCase();
 
@@ -508,25 +413,67 @@ function displayRecords(records) {
             record.authenticityAwareness === selectedAwareness;
 
         return matchesSearch && matchesAwareness;
-
     });
 
 
-    if (filteredRecords.length === 0) {
+    // ========================================
+    // NUMERIC SORTING
+    // ========================================
 
-        recordsContainer.innerHTML = `
+    if (selectedSort !== "default") {
 
-            <p>No matching survey responses found.</p>
+        filteredRecords.sort((a, b) => {
 
-        `;
+            const aValue = Number(a.perfumesPurchased);
+            const bValue = Number(b.perfumesPurchased);
 
-        return;
+            const aMissing =
+                a.perfumesPurchased === null ||
+                a.perfumesPurchased === undefined ||
+                a.perfumesPurchased === "" ||
+                !Number.isFinite(aValue);
 
+            const bMissing =
+                b.perfumesPurchased === null ||
+                b.perfumesPurchased === undefined ||
+                b.perfumesPurchased === "" ||
+                !Number.isFinite(bValue);
+
+            if (aMissing && bMissing) return 0;
+            if (aMissing) return 1;
+            if (bMissing) return -1;
+
+            return selectedSort === "ascending"
+                ? aValue - bValue
+                : bValue - aValue;
+        });
     }
 
 
-    recordsContainer.innerHTML = filteredRecords.map(record => `
+    // ========================================
+    // DYNAMIC SUMMARY
+    // ========================================
 
+    displaySummary(filteredRecords);
+
+
+    // ========================================
+    // NO MATCHING RECORDS
+    // ========================================
+
+    if (filteredRecords.length === 0) {
+        recordsContainer.innerHTML = `
+            <p>No matching survey responses found.</p>
+        `;
+        return;
+    }
+
+
+    // ========================================
+    // DISPLAY RESPONSE CARDS
+    // ========================================
+
+    recordsContainer.innerHTML = filteredRecords.map(record => `
         <div class="response-card">
 
             <h3>Respondent ${record.id}</h3>
@@ -556,6 +503,11 @@ function displayRecords(records) {
                 ${record.emptyBottleAction || "Not provided"}
             </p>
 
+            <p>
+                <strong>Perfumes Purchased:</strong>
+                ${record.perfumesPurchased ?? "Not provided"}
+            </p>
+
             ${
                 record.source === "Website submission"
                 ? "<p><strong>Source:</strong> Website submission</p>"
@@ -563,14 +515,12 @@ function displayRecords(records) {
             }
 
         </div>
-
     `).join("");
-
 }
 
 
 // ========================================
-// SEARCH AND FILTER EVENT LISTENERS
+// SEARCH, FILTER AND SORT
 // ========================================
 
 const searchInput =
@@ -578,6 +528,9 @@ const searchInput =
 
 const awarenessFilter =
     document.getElementById("awareness-filter");
+
+const sortOrder =
+    document.getElementById("sort-order");
 
 
 function refreshDisplayedRecords() {
@@ -588,13 +541,23 @@ function refreshDisplayedRecords() {
     ];
 
     displayRecords(allDisplayedRecords);
-
 }
 
 
-searchInput.addEventListener("input", refreshDisplayedRecords);
+searchInput.addEventListener(
+    "input",
+    refreshDisplayedRecords
+);
 
-awarenessFilter.addEventListener("change", refreshDisplayedRecords);
+awarenessFilter.addEventListener(
+    "change",
+    refreshDisplayedRecords
+);
+
+sortOrder.addEventListener(
+    "change",
+    refreshDisplayedRecords
+);
 
 
 // ========================================
@@ -608,9 +571,6 @@ const addRecordForm =
 addRecordForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
-
-
-    // Create a new response
 
     const newRecord = {
 
@@ -632,21 +592,13 @@ addRecordForm.addEventListener("submit", function(event) {
             document.getElementById("new-bottle").value,
 
         source: "Website submission"
-
     };
 
 
-    // Get previously saved responses
-
     const addedRecords = getSavedRecords();
-
-
-    // Add the new response
 
     addedRecords.push(newRecord);
 
-
-    // Save responses in localStorage
 
     try {
 
@@ -663,22 +615,13 @@ addRecordForm.addEventListener("submit", function(event) {
             "Sorry, your response could not be saved in this browser.";
 
         return;
-
     }
 
 
-    // Refresh the response cards
-
     refreshDisplayedRecords();
-
-
-    // Show success message
 
     document.getElementById("form-message").textContent =
         "Thank you! Your response has been added successfully.";
-
-
-    // Clear the form
 
     addRecordForm.reset();
 
@@ -692,8 +635,9 @@ addRecordForm.addEventListener("submit", function(event) {
 const themeToggle =
     document.getElementById("theme-toggle");
 
-// Load the previously saved theme
-const savedTheme = localStorage.getItem("theme");
+const savedTheme =
+    localStorage.getItem("theme");
+
 
 if (savedTheme === "dark") {
 
@@ -705,11 +649,9 @@ if (savedTheme === "dark") {
         "aria-label",
         "Switch to light mode"
     );
-
 }
 
 
-// Change theme when button is clicked
 themeToggle.addEventListener("click", function() {
 
     document.body.classList.toggle("dark-mode");
@@ -738,7 +680,6 @@ themeToggle.addEventListener("click", function() {
         );
 
         localStorage.setItem("theme", "light");
-
     }
 
 });
@@ -749,6 +690,7 @@ themeToggle.addEventListener("click", function() {
 // ========================================
 
 loadRecords();
+
 
 
 
