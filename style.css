@@ -484,3 +484,94 @@ footer {
         padding: 20px;
     }
 }
+
+/* =================================
+   LIGHT AND DARK MODE
+================================= */
+
+/* Dark Mode Colors */
+body.dark-mode {
+    background-color: #211b18;
+    color: #f8f3eb;
+}
+
+/* Header and Footer */
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #17120f;
+    color: #ffffff;
+}
+
+/* Main Sections */
+body.dark-mode section {
+    background-color: #30241f;
+    color: #f8f3eb;
+}
+
+/* Section Headings */
+body.dark-mode section h2,
+body.dark-mode section h3 {
+    color: #e2bd83;
+}
+
+/* Cards */
+body.dark-mode .summary-card,
+body.dark-mode .response-card,
+body.dark-mode .solution-card {
+    background-color: #382b25;
+    color: #f8f3eb;
+    border-color: #806b5b;
+}
+
+body.dark-mode .response-card h3,
+body.dark-mode .solution-content h3 {
+    color: #e2bd83;
+}
+
+/* Survey Form */
+body.dark-mode #add-record-form {
+    background-color: #382b25;
+    border-color: #806b5b;
+}
+
+body.dark-mode #add-record-form label {
+    color: #f8f3eb;
+}
+
+/* Input Fields */
+body.dark-mode input,
+body.dark-mode select {
+    background-color: #211b18;
+    color: #ffffff;
+    border-color: #b08d57;
+}
+
+/* Survey Data Link */
+body.dark-mode .survey-link {
+    background-color: #b08d57;
+    color: #ffffff;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+    background-color: #b08d57;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 15px;
+}
+
+#theme-toggle:hover {
+    background-color: #806b5b;
+}
+
+/* Keyboard Focus */
+#theme-toggle:focus-visible {
+    outline: 3px solid #e2bd83;
+    outline-offset: 3px;
+}
