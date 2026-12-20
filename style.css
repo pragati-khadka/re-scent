@@ -172,11 +172,14 @@ select {
 ================================= */
 
 .solution-card {
-    background-color: #fffaf3;
-    border: 1px solid #e5d5c2;
-    border-radius: 12px;
-    padding: 20px;
-    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 25px;
+    margin: 15px 0 25px;
+    background-color: var(--cream);
+    border: 1px solid #e0d8ca;
+    border-radius: 15px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -185,28 +188,30 @@ select {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
 }
 
-.solution-card h3 {
-    color: #79583e;
-    margin-bottom: 10px;
+.solution-card img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
 }
 
-.solution-card p {
+.solution-content {
+    flex: 1;
+}
+
+.solution-content h3 {
+    color: #79583e;
+    margin-bottom: 15px;
+}
+
+.solution-content p {
     line-height: 1.7;
 }
 
 /* =================================
-   SUSTAINABLE PACKAGING IMAGES
+   IMAGE ROW
 ================================= */
-
-.solution-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 10px;
-    margin-bottom: 15px;
-    display: block;
-    background-color: #fffaf3;
-}
 
 .image-row {
     display: flex;
@@ -222,6 +227,169 @@ select {
     border-radius: 10px;
     background-color: #fffaf3;
     display: block;
+}
+
+/* =================================
+   SURVEY DATA SECTION
+================================= */
+
+#survey-data {
+    text-align: center;
+    padding: 60px 10%;
+    background-color: var(--cream);
+}
+
+#survey-data p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+.survey-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: var(--brown);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.survey-link:hover {
+    background-color: var(--gold);
+}
+
+/* =================================
+   DISCOVER SURVEY RESPONSES
+================================= */
+
+#discover-responses {
+    padding: 60px 10%;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+#discover-responses > p {
+    max-width: 700px;
+    margin: 15px auto 30px;
+    line-height: 1.7;
+}
+
+.response-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+    max-width: 750px;
+}
+
+.response-controls input,
+.response-controls select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    flex: 1;
+    min-width: 0;
+}
+
+#records-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.response-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.response-card h3 {
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.response-card p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   SHARE YOUR PERFUME EXPERIENCE
+================================= */
+
+#add-response {
+    padding: 60px 10%;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+#add-response > p {
+    max-width: 700px;
+    margin: 15px auto 30px;
+    line-height: 1.7;
+}
+
+/* Form Container */
+#add-record-form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: var(--white);
+    border: 1px solid #e5d5c2;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+/* Form Labels */
+#add-record-form label {
+    font-weight: bold;
+    color: var(--brown);
+    margin-top: 8px;
+}
+
+/* Form Inputs */
+#add-record-form input,
+#add-record-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c8b9a5;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* Form Button */
+#add-record-form button {
+    margin-top: 15px;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--brown);
+    color: var(--white);
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#add-record-form button:hover {
+    background-color: var(--gold);
+}
+
+/* Form Message */
+#form-message {
+    font-weight: bold;
+    color: var(--soft-brown);
+    margin-top: 15px;
 }
 
 /* =================================
@@ -263,6 +431,23 @@ footer {
    MOBILE RESPONSIVE DESIGN
 ================================= */
 
+@media (max-width: 600px) {
+
+    .solution-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .solution-card img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .response-controls {
+        flex-direction: column;
+    }
+}
+
 @media (max-width: 480px) {
 
     header h1 {
@@ -294,75 +479,8 @@ footer {
     .image-row img {
         width: 100%;
     }
-}
-.solution-card {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    padding: 25px;
-    margin-bottom: 25px;
-    background-color: var(--cream);
-    border: 1px solid #e0d8ca;
-    border-radius: 15px;
-}
 
-.solution-card img {
-    width: 220px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 10px;
-    flex-shrink: 0;
-}
-
-.solution-content {
-    flex: 1;
-}
-
-.solution-content h3 {
-    margin-bottom: 15px;
-}
-
-.solution-content p {
-    line-height: 1.7;
-}
-
-@media (max-width: 600px) {
-    .solution-card {
-        flex-direction: column;
-        align-items: flex-start;
+    #add-record-form {
+        padding: 20px;
     }
-
-    .solution-card img {
-        width: 100%;
-        height: 220px;
-    }
-}
-
-/* Survey Data Section */
-
-#survey-data {
-    text-align: center;
-    padding: 60px 10%;
-    background-color: var(--cream);
-}
-
-#survey-data p {
-    max-width: 700px;
-    margin: 15px auto;
-    line-height: 1.7;
-}
-
-.survey-link {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 25px;
-    background-color: var(--brown);
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-    transition: 0.3s;
-}
-
-.survey-link:hover {
-    background-color: var(--gold);
 }
