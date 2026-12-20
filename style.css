@@ -1,6 +1,9 @@
 
-/* RE:SCENT - Website Styling */
+/* =================================
+   RE:SCENT - Website Styling
+================================= */
 
+/* Color Variables */
 :root {
     --cream: #f8f3eb;
     --brown: #38271f;
@@ -28,44 +31,62 @@ body {
     line-height: 1.6;
 }
 
-/* Header */
+/* =================================
+   HEADER AND NAVIGATION
+================================= */
+
 header {
     background-color: var(--brown);
     color: var(--white);
     text-align: center;
-    padding: 35px 20px;
+    padding: 30px 20px;
 }
 
 header h1 {
     font-size: 42px;
     letter-spacing: 5px;
-    margin-bottom: 8px;
-}
-
-header p {
-    color: #e4cfad;
     margin-bottom: 20px;
 }
 
-/* Navigation */
-nav {
+/* Navigation Container */
+header nav {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
 }
 
-nav a {
+/* Navigation List */
+header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav li {
+    list-style: none;
+}
+
+header nav a {
     color: var(--white);
     text-decoration: none;
     font-size: 15px;
+    transition: color 0.3s ease;
 }
 
-nav a:hover {
+header nav a:hover {
     color: var(--gold);
 }
 
-/* Main Content */
+/* =================================
+   MAIN CONTENT
+================================= */
+
 main {
     width: 90%;
     max-width: 1100px;
@@ -88,7 +109,15 @@ section h2 {
     padding-bottom: 10px;
 }
 
-/* Controls */
+section h3 {
+    margin-bottom: 10px;
+    color: var(--soft-brown);
+}
+
+/* =================================
+   CONTROLS
+================================= */
+
 .controls {
     display: flex;
     flex-wrap: wrap;
@@ -104,59 +133,46 @@ select {
     font-size: 14px;
 }
 
-/* Record Container */
+/* =================================
+   RECORD CONTAINER
+================================= */
+
 #records-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 20px;
 }
 
-/* Footer */
-footer {
-    background-color: var(--brown);
-    color: var(--white);
+/* =================================
+   SURVEY SUMMARY
+================================= */
+
+.summary-card {
+    background-color: #fffaf3;
+    border: 1px solid #e5d5c2;
+    border-radius: 10px;
+    padding: 20px;
     text-align: center;
-    padding: 25px;
-    margin-top: 40px;
+    margin: 10px 0;
 }
 
-/* Tablet */
-@media (max-width: 768px) {
-    header h1 {
-        font-size: 32px;
-    }
-
-    nav {
-        gap: 15px;
-    }
-
-    section {
-        padding: 20px;
-    }
+.summary-card h3 {
+    color: var(--soft-brown);
+    margin-bottom: 10px;
 }
 
-/* Mobile */
-@media (max-width: 480px) {
-    header h1 {
-        font-size: 28px;
-    }
-
-    main {
-        width: 94%;
-    }
-
-    .controls {
-        flex-direction: column;
-    }
-
-    input,
-    select {
-        width: 100%;
-    }
+.summary-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--gold);
 }
-/* Educational solution sections */
+
+/* =================================
+   EDUCATIONAL SOLUTION CARDS
+================================= */
+
 .solution-card {
-    background-color: var(--card-bg, #fffaf3);
+    background-color: #fffaf3;
     border: 1px solid #e5d5c2;
     border-radius: 12px;
     padding: 20px;
@@ -177,7 +193,11 @@ footer {
 .solution-card p {
     line-height: 1.7;
 }
-/* Sustainable Packaging Images */
+
+/* =================================
+   SUSTAINABLE PACKAGING IMAGES
+================================= */
+
 .solution-card img {
     width: 100%;
     height: 220px;
@@ -185,42 +205,6 @@ footer {
     border-radius: 10px;
     margin-bottom: 15px;
     display: block;
-    background-color: #fffaf3;
-}
-/* Sustainable Packaging Images */
-
-.solution-card > img {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 10px;
-    background-color: #fffaf3;
-    display: block;
-    margin-bottom: 15px;
-}
-
-.image-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    margin-bottom: 15px;
-}
-
-.image-row img {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 10px;
-    background-color: #fffaf3;
-    display: block;
-}
-/* Sustainable packaging images */
-.solution-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 10px;
-    margin-bottom: 15px;
     background-color: #fffaf3;
 }
 
@@ -228,8 +212,157 @@ footer {
     display: flex;
     gap: 10px;
     align-items: center;
+    margin-bottom: 15px;
 }
 
 .image-row img {
     width: calc(50% - 5px);
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: #fffaf3;
+    display: block;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: var(--brown);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header nav ul {
+        gap: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    main {
+        width: 94%;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    input,
+    select {
+        width: 100%;
+    }
+
+    .image-row {
+        flex-direction: column;
+    }
+
+    .image-row img {
+        width: 100%;
+    }
+}
+.solution-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: var(--cream);
+    border: 1px solid #e0d8ca;
+    border-radius: 15px;
+}
+
+.solution-card img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.solution-content {
+    flex: 1;
+}
+
+.solution-content h3 {
+    margin-bottom: 15px;
+}
+
+.solution-content p {
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .solution-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .solution-card img {
+        width: 100%;
+        height: 220px;
+    }
+}
+
+/* Survey Data Section */
+
+#survey-data {
+    text-align: center;
+    padding: 60px 10%;
+    background-color: var(--cream);
+}
+
+#survey-data p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+.survey-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: var(--brown);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.survey-link:hover {
+    background-color: var(--gold);
 }
